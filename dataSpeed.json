@@ -1,6 +1,6 @@
 {
   "Info": {
-    "DateTimeLastUpdate": "2026-12-19T05:58:36.783Z"
+    "DateTimeLastUpdate": "2026-12-19T11:51:26.424Z"
   },
   "TT": [
     {
@@ -6898,23 +6898,23 @@
       "Pilote": "Sébastien Bertaux ",
       "NumeroPuce": "8760604",
       "BestLap": {
-        "Lap": 22.21,
-        "Date": "2026-12-12T14:53:19.761+01:00"
+        "Lap": 21.741,
+        "Date": "2026-12-19T12:05:44.337+01:00"
       },
       "Best3Laps": {
-        "Lap": 67.715,
+        "Lap": 67.369,
         "DetailsLaps": [
           {
-            "lap": 22.546
+            "lap": 22.452
           },
           {
-            "lap": 22.642
+            "lap": 22.265
           },
           {
-            "lap": 22.527
+            "lap": 22.652
           }
         ],
-        "Date": "2026-12-12T13:58:42.45+01:00"
+        "Date": "2026-12-19T12:12:33.779+01:00"
       },
       "BestFiveMinutes": {
         "Laps": 14,
